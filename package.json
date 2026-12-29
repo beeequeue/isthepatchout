@@ -35,7 +35,7 @@
     "@antfu/eslint-config": "10.0.0",
     "@iconify-json/lucide": "1.2.168",
     "@iconify-json/simple-icons": "1.2.107",
-    "@sveltejs/adapter-node": "6.0.7",
+    "@sveltejs/adapter-node": "6.0.8",
     "@sveltejs/kit": "3.5.3",
     "@sveltejs/vite-plugin-svelte": "7.3.3",
     "@tsconfig/node26": "26.0.2",
